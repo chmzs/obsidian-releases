@@ -82024,5 +82024,12 @@
     "author": "Nelson Pacheco de ",
     "description": "Content creation hub with a smooth drag-and-drop production Kanban, video cards, packaging checklists, and linked script notes. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "nelxson2099/obsidian-creator-studio"
+  },
+  {
+    "id": "deepseek-harbor",
+    "name": "DeepSeek Harbor",
+    "author": "chmzs",
+    "description": "DeepSeek-Harness (DSH) 原生侧边栏：在笔记库旁流式对话、执行工具、双链与附件桥接；自动发现/管理本地 DSH，支持自定义 HTTPS 与私有 CA。",
+    "repo": "chmzs/obsidian-deepseek-harbor"
   }
 ]
